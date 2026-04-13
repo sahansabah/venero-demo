@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --color-pink-50: #fff1f2;
+  --color-pink-100: #ffe4e6;
+  --color-pink-200: #fecdd3;
+  --color-pink-300: #fda4af;
+  --color-pink-400: #fb7185;
+  --color-pink-500: #f43f5e;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fce4ec] text-gray-900 font-sans;
+    background-image: radial-gradient(circle at 20% 20%, rgba(255, 182, 193, 0.4) 0%, transparent 40%),
+                      radial-gradient(circle at 80% 80%, rgba(255, 192, 203, 0.4) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+}
+
+.glass {
+  @apply bg-white/30 backdrop-blur-md border border-white/40 shadow-xl;
+}
+
+.glass-dark {
+  @apply bg-black/5 backdrop-blur-md border border-white/20;
+}
+
+.glass-card {
+  @apply bg-white/40 backdrop-blur-lg border border-white/50 shadow-lg hover:shadow-xl transition-all duration-300;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
